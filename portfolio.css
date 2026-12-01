@@ -227,6 +227,8 @@ footer p{font-size:11px}
   border:1px solid #ffffff2e;box-shadow:0 18px 40px #000a;transform:rotate(-2.5deg);z-index:1}
 .web-shot.web-shot-stack::after{z-index:2}
 @media(max-width:640px){.web-shot.web-shot-stack .web-shot-layer{width:40%;right:2.5%;bottom:5%}}
+/* パン屋カフェ：縦書きのキャッチを隠さないよう、重ねる画面は左下に */
+.web-shot.web-shot-stack.layer-left .web-shot-layer{right:auto;left:2.5%;transform:rotate(2deg)}
 /* 02 Practice: 実画面スクショ */
 .practice-grid .web-shot{margin:28px 0 0}
 .practice-grid article:hover .web-shot::after{opacity:0}
